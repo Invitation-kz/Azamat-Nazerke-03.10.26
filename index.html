@@ -50,6 +50,17 @@
     opacity: 1;
   }
 
+ .arrow-container {
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+.arrow-container img {
+    width: 100px; /* меняй размер по вкусу */
+    height: auto;
+}
+
   /* ТАЙМЕР */
   .timer-wrapper {
     position: relative;
@@ -283,11 +294,12 @@
 <!-- ФОТО 1 -->
 <div class="element-animation"><img src="photo1.png" alt="photo1"></div>
 
-<!-- GIF 2 -->
-<div class="element-animation"><img src="arrow.gif" alt="arrow"></div>
+<div class="element-animation arrow-container">
+    <img src="arrow.gif" alt="arrow">
+</div>
 
 <!-- ФОТО 3 -->
-<div class="element-animation"><img src="photo2.gif" alt="photo2"></div>
+<div class="element-animation"><img src="photo2.png" alt="photo2"></div>
 
 <!-- ФОТО 4 -->
 <div class="element-animation"><img src="photo3.png" alt="photo3"></div>
